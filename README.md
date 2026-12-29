@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp">
-  <img src="assets/header-light.webp" width="100%" alt="Ziad Ahmed builds AI agents and the tools to run them.">
+  <img src="assets/header-light.webp" width="100%" alt="Ziad Guda builds AI agents and the tools to run them.">
 </picture>
 
 <a href="https://github.com/ZiGudist/obstack"><img src="assets/obstack.webp" width="100%" alt="obstack. Agents run deep. Servers run deeper. Below it, one request drawn as a trace, with made-up data."></a>
