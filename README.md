@@ -31,6 +31,7 @@
 
 - **[AEP](https://github.com/ZiGudist/AEP-Agentic-Engineering-Protocol)** is a group chat for coding agents, so the agents on your team stop contradicting each other.
 - **[Ziarmy](https://github.com/ZiGudist/ziarmy)** is a Claude Code plugin with a team of agents that plan, build, test and ship.
+- **[Claude Switcher](https://github.com/ZiGudist/claude-switcher)** is a Mac menu bar app that opens a separate Claude Desktop window for each of your accounts.
 - **[Claude Stats](https://github.com/ZiGudist/claude-stats-dynamic-island)** turns your MacBook's notch into a live view of your Claude Code tokens and cost.
 
 <a href="https://github.com/ZiGudist/claude-stats-dynamic-island"><img src="assets/claude-stats.gif" width="480" alt="Claude Stats around a MacBook's notch, with a small pixel-art character."></a>
