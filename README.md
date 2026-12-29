@@ -1,50 +1,36 @@
-# Ziad Ahmed
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp">
+  <img src="assets/header-light.webp" width="100%" alt="Ziad Ahmed builds AI agents and the tools to run them.">
+</picture>
 
-**AI engineer. I build open-source tools for AI agents: one shows you what they did, the other gets finished work out of them.**
+<a href="https://github.com/ZiGudist/obstack"><img src="assets/obstack.webp" width="100%" alt="obstack. Agents run deep. Servers run deeper. Below it, one request drawn as a trace, with made-up data."></a>
 
-[obstack.dev](https://obstack.dev) · [LinkedIn](https://www.linkedin.com/in/ziad-ahmed-abdelsalam/) · [Email](mailto:ziadabdelsalam143@gmail.com)
+**obstack** is open-source observability for servers and AI agents. It joins every API call, agent step, model call and pod into one trace, so you can follow a failure all the way down.
 
-## Featured
+[Try the live demo](https://obstack.dev/app) &nbsp;&nbsp; [Read the docs](https://obstack.dev/docs) &nbsp;&nbsp; [See the code](https://github.com/ZiGudist/obstack)
 
-### [obstack](https://github.com/ZiGudist/obstack)
+<br>
 
-**Every layer. One trace.** Open-source observability for infrastructure and AI agents. It joins your API calls, agent steps, tool calls, model calls and pods into one trace, so you can follow a failure from the request to the prompt to the pod. It speaks OpenTelemetry, and you can run it on your own servers.
+<a href="https://github.com/ZiGudist/nova"><img src="assets/nova.webp" width="100%" alt="Nova. You talk to Nova. Experts do the work. You ask in the chat, an expert builds it, the checks run again and a critic reads it, and you merge."></a>
 
-<a href="https://github.com/ZiGudist/obstack">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/obstack-dark.png">
-    <img src="assets/obstack-light.png" alt="An obstack trace: one request drawn as a waterfall of API, tool, agent and model steps, with the pods they ran on underneath. The data is made up.">
-  </picture>
-</a>
+**Nova** is an open-source agent harness for your Mac, built on Claude Code. You plan in a chat, experts build in their own worktrees, and every change reaches you as a pull request with its proof.
 
-[Try the demo, no account needed](https://obstack.dev/app) · [Docs](https://obstack.dev/docs) · [Code](https://github.com/ZiGudist/obstack)
+[See how it works](https://github.com/ZiGudist/nova/blob/main/docs/how-it-works.md) &nbsp;&nbsp; [See the code](https://github.com/ZiGudist/nova)
 
-### [Nova](https://github.com/ZiGudist/nova)
+<br>
 
-**You talk to Nova. Experts do the work.** An AI agent harness for your Mac, built on Claude Code. You plan in a chat, and each task goes to an expert in its own git worktree. Plain code runs the checks again, a critic reads the change, and it reaches you as a pull request with its proof. The merge stays yours.
+<img src="assets/enaga.webp" width="100%" alt="Enaga. Every customer answered, in Arabic or English.">
 
-<a href="https://github.com/ZiGudist/nova"><img src="assets/nova.png" alt="Nova's dashboard, from a chat line to a pull request that is ready to merge. The data is made up."></a>
+**Enaga** is an AI employee for businesses in the Gulf. It answers customers from what the company knows, and acts through the company's own systems. In private development.
 
-[How it works](https://github.com/ZiGudist/nova/blob/main/docs/how-it-works.md) · [Code](https://github.com/ZiGudist/nova)
+<br>
 
-## Tools for coding agents
+<a href="https://sakan-bice.vercel.app/ae"><img src="assets/sakan.webp" width="50%" alt="Sakan. I want an apartment in Dubai Marina with AED 500,000 down and AED 20,000 a month."></a><img src="assets/cashew.webp" width="50%" alt="Cashew. Someone asks: Sam, can we still make the 12th if the gate slips a week? Cashew answers: Yes, but only with the tablet fix in the first week.">
 
-- **[AEP](https://github.com/ZiGudist/AEP-Agentic-Engineering-Protocol)** is a group chat for coding agents, so the agents on your team stop contradicting each other.
-- **[Ziarmy](https://github.com/ZiGudist/ziarmy)** is a Claude Code plugin with a team of agents that plan, build, test and ship.
-- **[Claude Switcher](https://github.com/ZiGudist/claude-switcher)** is a Mac menu bar app that opens a separate Claude Desktop window for each of your accounts.
-- **[Claude Stats](https://github.com/ZiGudist/claude-stats-dynamic-island)** turns your MacBook's notch into a live view of your Claude Code tokens and cost.
+**Sakan** finds you a home from a sentence. Say what you want and what you can pay, and it searches the listings and tells you plainly when nothing fits. [Try it live](https://sakan-bice.vercel.app/ae)
 
-<a href="https://github.com/ZiGudist/claude-stats-dynamic-island"><img src="assets/claude-stats.gif" width="480" alt="Claude Stats around a MacBook's notch, with a small pixel-art character."></a>
+**Cashew** is a meeting copilot for the Mac. When someone asks you a question on a call, it writes the answer from your own notes. In private development.
 
-## Mac and local apps
+<br>
 
-- **[Anchor](https://github.com/ZiGudist/anchor-reader)** is a Mac reader for people who find long documents hard to stay with: one small bite at a time, in big type.
-- **[Local Meeting Assistant](https://github.com/ZiGudist/local-meeting-assistant)** records, transcribes and summarizes your meetings on your own machine. Nothing goes to a cloud.
-
-## Stack
-
-TypeScript, Python, Go and Swift · Claude, LangChain and LangGraph · Next.js and FastAPI · PostgreSQL, Docker, Kubernetes and OpenTelemetry
-
----
-
-Open to freelance AI work: [Upwork](https://www.upwork.com/freelancers/~01ed61069bdf946adc) or [email](mailto:ziadabdelsalam143@gmail.com).
+I take on freelance AI work. Find me on [Upwork](https://www.upwork.com/freelancers/~01ed61069bdf946adc) or [LinkedIn](https://www.linkedin.com/in/ziad-ahmed-abdelsalam/), or [send me an email](mailto:ziadabdelsalam143@gmail.com).
