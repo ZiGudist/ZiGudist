@@ -1,87 +1,49 @@
-<div align="center">
-
 # Ziad Ahmed
 
-### AI Engineer — I build & ship LLM products: RAG, agents, and fine-tuning
+**AI engineer. I build open-source tools for AI agents: one shows you what they did, the other gets finished work out of them.**
 
-[![Hire me on Upwork](https://img.shields.io/badge/Hire_me_on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ed61069bdf946adc)
-[![Email](https://img.shields.io/badge/Email-ziadabdelsalam143@gmail.com-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ziadabdelsalam143@gmail.com)
-![Available for freelance](https://img.shields.io/badge/Status-Open_to_freelance-2ea44f?style=for-the-badge)
+[obstack.dev](https://obstack.dev) · [LinkedIn](https://www.linkedin.com/in/ziad-ahmed-abdelsalam/) · [Email](mailto:ziadabdelsalam143@gmail.com)
 
-</div>
+## Featured
 
----
+### [obstack](https://github.com/ZiGudist/obstack)
 
-I turn AI and LLM ideas into products that actually ship. I help founders and teams build **retrieval-augmented (RAG) systems, autonomous agents, and custom LLM applications** — from prototype to production. Comfortable across the stack: Python/Go on the backend, Next.js on the front, and the modern LLM tooling in between.
+**Every layer. One trace.** Open-source observability for infrastructure and AI agents. It joins your API calls, agent steps, tool calls, model calls and pods into one trace, so you can follow a failure from the request to the prompt to the pod. It speaks OpenTelemetry, and you can run it on your own servers.
 
-**Open to freelance work** → [Upwork](https://www.upwork.com/freelancers/~01ed61069bdf946adc) · [ziadabdelsalam143@gmail.com](mailto:ziadabdelsalam143@gmail.com)
+<a href="https://github.com/ZiGudist/obstack">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/obstack-dark.png">
+    <img src="assets/obstack-light.png" alt="An obstack trace: one request drawn as a waterfall of API, tool, agent and model steps, with the pods they ran on underneath. The data is made up.">
+  </picture>
+</a>
 
----
+[Try the demo, no account needed](https://obstack.dev/app) · [Docs](https://obstack.dev/docs) · [Code](https://github.com/ZiGudist/obstack)
 
-## 🚀 Featured Work
+### [Nova](https://github.com/ZiGudist/nova)
 
-### [Zabotique](https://zabotique.vercel.app) &nbsp;·&nbsp; 🟢 Live
+**You talk to Nova. Experts do the work.** An AI agent harness for your Mac, built on Claude Code. You plan in a chat, and each task goes to an expert in its own git worktree. Plain code runs the checks again, a critic reads the change, and it reaches you as a pull request with its proof. The merge stays yours.
 
-A boutique of digital wedding & engagement invitations — pick a template, customize the details, pay once, and share a hosted link with your guests. Bilingual Arabic + English.
+<a href="https://github.com/ZiGudist/nova"><img src="assets/nova.png" alt="Nova's dashboard, from a chat line to a pull request that is ready to merge. The data is made up."></a>
 
-**Stack:** Next.js 16 · Supabase (Postgres, Auth, Storage) · Lemon Squeezy · Resend · Vercel
+[How it works](https://github.com/ZiGudist/nova/blob/main/docs/how-it-works.md) · [Code](https://github.com/ZiGudist/nova)
 
-<a href="https://zabotique.vercel.app"><img src="assets/zabotique.png" alt="Zabotique — live product" width="640"/></a>
+## Tools for coding agents
 
-**[→ Open the live site](https://zabotique.vercel.app)** &nbsp;·&nbsp; **[📖 Read the case study](case-studies/zabotique.md)**
+- **[AEP](https://github.com/ZiGudist/AEP-Agentic-Engineering-Protocol)** is a group chat for coding agents, so the agents on your team stop contradicting each other.
+- **[Ziarmy](https://github.com/ZiGudist/ziarmy)** is a Claude Code plugin with a team of agents that plan, build, test and ship.
+- **[Claude Stats](https://github.com/ZiGudist/claude-stats-dynamic-island)** turns your MacBook's notch into a live view of your Claude Code tokens and cost.
 
-<br/>
+<a href="https://github.com/ZiGudist/claude-stats-dynamic-island"><img src="assets/claude-stats.gif" width="480" alt="Claude Stats around a MacBook's notch, with a small pixel-art character."></a>
 
-### More projects
+## Mac and local apps
 
-| Project | What it does | Stack | Status |
-|---|---|---|---|
-| **Gaudia** | AI-generated animated event invitations — chat your invitation into existence, then send a permanent link guests can open | Next.js 16 · Vercel AI SDK · Claude | 🔵 In active development · *code private, walkthrough on request* |
-| **Mentra** | Multi-tenant AI agent platform — registers any HTTP API and exposes it as a tool to a Claude-powered chat agent | FastAPI · Go · PostgreSQL | 🔵 In active development · *code private, walkthrough on request* |
-| **Agentic RAG** | Infrastructure-agnostic agentic RAG platform — swap vector stores and models without rewrites | Python · vector DBs · LLM agents | 🔵 R&D · *code private, walkthrough on request* |
-| [**txt-sql-langchain-agent**](https://github.com/Ziadabdelsalam/txt-sql-langchain-agent) | Plain-English → read-only PostgreSQL analytics via a LangChain agent | LangChain · FastAPI · Streamlit · LangSmith | 🟢 Public |
-| [**deal-brief**](https://github.com/Ziadabdelsalam/deal-brief) | LLM-powered deal-text extraction pipeline with a React UI | Python · LLM · React | 🟢 Public |
-| [**Dahab-chatbot**](https://github.com/Ziadabdelsalam/Dahab-chatbot) | MCP client that scrapes r/dahab posts & comments into a clean text corpus for a chatbot | Python · asyncio · MCP · pandas | 🟢 Public |
+- **[Anchor](https://github.com/ZiGudist/anchor-reader)** is a Mac reader for people who find long documents hard to stay with: one small bite at a time, in big type.
+- **[Local Meeting Assistant](https://github.com/ZiGudist/local-meeting-assistant)** records, transcribes and summarizes your meetings on your own machine. Nothing goes to a cloud.
 
-> Private repos are client / product IP. Happy to walk through architecture and code live on a call.
+## Stack
 
----
-
-## 🛠️ Tech Stack
-
-**LLM / AI**
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-5A4FCF?style=for-the-badge)
-![Fine-tuning](https://img.shields.io/badge/Fine--tuning-5A4FCF?style=for-the-badge)
-
-**Backend**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-**Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Data / Infra**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+TypeScript, Python, Go and Swift · Claude, LangChain and LangGraph · Next.js and FastAPI · PostgreSQL, Docker, Kubernetes and OpenTelemetry
 
 ---
 
-<div align="center">
-
-### 📬 Available for freelance AI work
-
-[![Hire me on Upwork](https://img.shields.io/badge/Hire_me_on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ed61069bdf946adc)
-[![Email](https://img.shields.io/badge/Email-ziadabdelsalam143@gmail.com-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ziadabdelsalam143@gmail.com)
-
-</div>
-
-<!-- profile -->
+Open to freelance AI work: [Upwork](https://www.upwork.com/freelancers/~01ed61069bdf946adc) or [email](mailto:ziadabdelsalam143@gmail.com).
